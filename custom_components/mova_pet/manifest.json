@@ -1,14 +1,13 @@
 {
   "domain": "mova_pet",
   "name": "Mova Pet",
-  "version": "1.0.0",
+  "categories": [
+    "pets"
+  ],
   "codeowners": [
     "@Hallowed86"
   ],
   "config_flow": true,
-  "iot_class": "cloud_polling",
-  "integration_type": "hub",
-  "requirements": [],
   "dependencies": [
     "http",
     "panel_custom",
@@ -16,5 +15,9 @@
     "websocket_api"
   ],
   "documentation": "https://github.com/Hallowed86/ha-mova-pet",
-  "issue_tracker": "https://github.com/Hallowed86/ha-mova-pet/issues"
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Hallowed86/ha-mova-pet/issues",
+  "requirements": [],
+  "version": "1.0.0"
 }
