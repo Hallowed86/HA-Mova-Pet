@@ -1,0 +1,129 @@
+{
+  "options": {
+    "step": {
+      "init": {
+        "title": "Anzeige",
+        "data": {
+          "show_sidebar": "MOVA Pet in der Seitenleiste anzeigen",
+          "local_cats": "Optionale lokale Katzennamen ohne MOVA-Profil (ein Name pro Zeile)"
+        }
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Bei MOVAhome anmelden",
+        "description": "Wähle den Server deines MOVAhome-Kontos und melde dich mit E-Mail-Adresse und Passwort an.",
+        "data": {
+          "email": "E-Mail-Adresse",
+          "password": "Passwort",
+          "region": "MOVA-Server"
+        }
+      },
+      "reconfigure": {
+        "title": "MOVAhome-Passwort ändern",
+        "data": {
+          "password": "Neues Passwort"
+        }
+      },
+      "reauth_confirm": {
+        "title": "MOVAhome-Passwort aktualisieren",
+        "data": {
+          "password": "Passwort"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Der ausgewählte MOVA-Server konnte nicht abgefragt werden.",
+      "invalid_auth": "MOVA hat die Anmeldung abgelehnt. Verwende E-Mail-Adresse und Passwort deines MOVAhome-Kontos.",
+      "no_devices": "Kein unterstütztes MOVA-Pet-Gerät gefunden."
+    },
+    "abort": {
+      "already_configured": "Dieses Konto ist bereits eingerichtet.",
+      "reauth_successful": "Passwort aktualisiert."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "bowl_weight": {
+        "name": "Napfgewicht"
+      },
+      "bowl_status": {
+        "name": "Napfstatus",
+        "state": {
+          "present": "Eingesetzt",
+          "missing": "Fehlt"
+        }
+      },
+      "readable_properties": {
+        "name": "Lesbare Eigenschaften"
+      },
+      "last_toilet_visit": {
+        "name": "Letzter Toilettengang (heute oder gestern)"
+      },
+      "toilet_visits_today": {
+        "name": "Toilettengänge heute"
+      },
+      "last_feed": {
+        "name": "Letztes Futterausgabeereignis"
+      },
+      "last_feed_portions": {
+        "name": "Letzte ausgegebene Portionen (experimentell)"
+      },
+      "last_feed_method": {
+        "name": "Letzte Fütterungsart (experimentell)"
+      },
+      "last_feed_result": {
+        "name": "Letztes Ausgabeergebnis (experimentell)"
+      },
+      "toilet_visits_yesterday": {
+        "name": "Toilettengänge gestern"
+      },
+      "urine_today": {
+        "name": "Urinereignisse heute"
+      },
+      "feces_today": {
+        "name": "Kotereignisse heute"
+      },
+      "unknown_today": {
+        "name": "Unklassifizierte Toilettengänge heute"
+      },
+      "mean_visit_duration": {
+        "name": "Durchschnittliche Aufenthaltsdauer heute"
+      },
+      "last_cleaning": {
+        "name": "Letzte Reinigung"
+      },
+      "raw_weight": {
+        "name": "Letzter Gewichtsrohwert"
+      },
+      "cleaning_delay": {
+        "name": "Reinigungsverzögerung"
+      },
+      "waste_bin_report": {
+        "name": "Letzte Abfallbehältermeldung (48 h)"
+      },
+      "estimated_weight": {
+        "name": "Geschätztes Gewicht (experimentell)"
+      },
+      "liner_remaining": {
+        "name": "Schutzunterlage – Restlaufzeit (vorläufig)"
+      }
+    },
+    "camera": {
+      "live_video": {
+        "name": "Livebild"
+      }
+    }
+  },
+  "selector": {
+    "region": {
+      "options": {
+        "eu": "Europa (EU)",
+        "us": "USA (US)",
+        "cn": "China (CN)"
+      }
+    }
+  }
+}
